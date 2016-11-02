@@ -53,7 +53,8 @@ given, but alpha-numerically sorted
 
 then you can make a file to load the app: 
 
-`load.js`
+`load.js`  
+
     'use strict';
 
     var use_angular = require('node-ng');
